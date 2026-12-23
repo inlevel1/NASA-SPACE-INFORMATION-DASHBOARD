@@ -1,5 +1,5 @@
 // 여기에 NASA API 키를 입력하세요 (발급 전 테스트 시 'DEMO_KEY' 사용 가능)
-const NASA_API_KEY = 'SKwEkweeRN99IAtZ1ZOhVoP8Qv1khDkBNSeje5hp';
+const NASA_API_KEY = 'DEMO_KEY';
 
 const APOD_API_URL = 'https://api.nasa.gov/planetary/apod';
 const NEO_API_URL = 'https://api.nasa.gov/neo/rest/v1/feed';
